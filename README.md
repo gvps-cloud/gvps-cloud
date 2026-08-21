@@ -15,9 +15,6 @@
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![Digital Ocean](https://img.shields.io/badge/-Digital%20Ocean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white)
 
-## 📊 GitHub Stats
-![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=gvps-cloud&show_icons=true&theme=dark)
-
 ## 🤝 Connect With Us
 [![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://gvps.cloud/discord)
 
